@@ -27,7 +27,7 @@ This is **not** the main APK. There is no `classes.dex`, no Java/Kotlin source, 
 |------|---------|
 | `apktool-decoded/` | Output of `apktool d` (readable manifest + original META-INF) |
 | `extracted/` | Raw files from the XAPK zip |
-| `split-binaries/` | Large Unity assets split into ≤40 MB parts for GitHub |
+| `split-binaries/` | Large Unity assets split into ≤20 MB parts for GitHub |
 | `docs/` | Inventory, SHA-256, string samples from the UnityFS |
 
 ## Reassemble the big Unity bundle
