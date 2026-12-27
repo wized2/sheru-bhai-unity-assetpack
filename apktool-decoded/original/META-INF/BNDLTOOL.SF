@@ -1,0 +1,20 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA1-Digest-Manifest: D1koUO1vMZvKGfqW01gWr0JkGKM=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA1-Digest: Je+hpBeFjzCd+Jd6V4t90bG60Ro=
+
+Name: assets/bin/Data/datapack.unity3d
+SHA1-Digest: M6Cuiz3YqGjm/4Vu1voUSi2NV9A=
+
+Name: assets/bin/Data/resources.resource
+SHA1-Digest: xEsGtXsPhGQ+26hQIj+Tcg52Vfk=
+
+Name: assets/bin/Data/sharedassets1.resource
+SHA1-Digest: 9hh3WBoKv5nHM2arrjl6gwaMAoY=
+
+Name: stamp-cert-sha256
+SHA1-Digest: Bs40BvDZ1xrbgQrPTD2x5w/NfHQ=
+

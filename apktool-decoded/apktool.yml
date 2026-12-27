@@ -1,0 +1,21 @@
+version: 2.11.1
+apkFileName: SheruBhaiGame.xapk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  - 1
+  tag: null
+sdkInfo:
+packageInfo:
+  forcedPackageId: null
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 17
+  versionName: null
+sharedLibrary: false
+sparseResources: true
+compactEntries: true
+doNotCompress:
+- assets/bin/Data/datapack.unity3d
+- assets/bin/Data/resources.resource
+- assets/bin/Data/sharedassets1.resource

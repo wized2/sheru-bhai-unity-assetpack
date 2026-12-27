@@ -1,0 +1,5 @@
+*.xapk
+*.apk
+*.unity3d
+!split-binaries/*.part
+.DS_Store
